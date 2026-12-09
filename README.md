@@ -7,8 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mosquerast3"><img src="https://img.shields.io/badge/LinkedIn-mosquerast3-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mosquerast3.dev@gmail.com"><img src="https://img.shields.io/badge/Email-mosquerast3.dev%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Email-mosquerast3.dev%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email: mosquerast3.dev@gmail.com" />
   <img src="https://img.shields.io/badge/Open%20to%20work-✔-2ea44f?style=flat" alt="Open to work" />
 </p>
 
@@ -64,17 +63,17 @@ I work at **Capgemini** on Application Management Services (AMS) for multination
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logoColor=white)
 
 **Cloud & Tools**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 🌱 Currently ramping up on
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -92,13 +91,6 @@ I work at **Capgemini** on Application Management Services (AMS) for multination
 - 💻 **Systems Engineer** — Corporación Unificada Nacional de Educación Superior (CUN)
 - 📊 **Specialization in Artificial Intelligence Applied to Data Analytics** — Corporación Universitaria de Asturias *(in progress)*
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MosqueraSt3&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MosqueraSt3&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
 ### 📫 Let's connect
 
-I'm open to new opportunities and collaborations, especially in **data engineering**, **business intelligence**, **backend development** and **applied AI**. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/mosquerast3) or by [email](mailto:mosquerast3.dev@gmail.com) — I'm always happy to talk about software, data and new challenges.
+I'm open to new opportunities and collaborations, especially in **data engineering**, **business intelligence**, **backend development** and **applied AI**. The best way to reach me is by email at **mosquerast3.dev@gmail.com** — I'm always happy to talk about software, data and new challenges.
