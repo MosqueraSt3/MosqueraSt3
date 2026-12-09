@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  📄 CV: <a href="https://mosquerast3.github.io/cv/Steven-Mosquera-CV-Data-Engineer.pdf"><b>Data Engineer</b></a> · <a href="https://mosquerast3.github.io/cv/Steven-Mosquera-CV-Software-Developer.pdf"><b>Software Developer</b></a>
+</p>
+
+<p align="center">
   🌎 Colombia (UTC−5) · Open to <b>remote</b> or <b>relocation</b> · English B1+ (C1 in progress) · Spanish native
 </p>
 
@@ -24,6 +28,8 @@ I'm a **Data Engineer with 5+ years of experience**. I build and run data pipeli
 ### Highlights
 
 - **Generative AI in operations, 2026, 20-person AMS team:** 454+ hours saved, ~50% efficiency gain on AI-assisted tickets, average ticket time down from 103 h to 19.5 h. *Measured as real hours logged with AI vs. estimated hours for the same work without AI.*
+- **70% fewer incidents** through continuous improvement of the applications we support.
+- **10,000+ duplicated lines removed** with AI assistance, paying down technical debt and saving significant time and cost.
 - **Faster Snowflake ETLs:** optimized Python ETL processes with parallel execution for daily batch loads.
 - **MCP server over Confluence** that automates the team's documentation; **agentic RAG** for onboarding and incident handling across 100+ applications *(in progress)*.
 - **Enterprise SSO:** integrated Single Sign-On with Azure Active Directory.
