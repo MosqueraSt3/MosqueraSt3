@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/mosquerast3"><img src="https://img.shields.io/badge/LinkedIn-mosquerast3-0A66C2?style=flat" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Email-mosquerast3.dev%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email: mosquerast3.dev@gmail.com" />
   <img src="https://img.shields.io/badge/Open%20to%20work-✔-2ea44f?style=flat" alt="Open to work" />
 </p>
@@ -93,4 +94,4 @@ I work at **Capgemini** on Application Management Services (AMS) for multination
 
 ### 📫 Let's connect
 
-I'm open to new opportunities and collaborations, especially in **data engineering**, **business intelligence**, **backend development** and **applied AI**. The best way to reach me is by email at **mosquerast3.dev@gmail.com** — I'm always happy to talk about software, data and new challenges.
+I'm open to new opportunities and collaborations, especially in **data engineering**, **business intelligence**, **backend development** and **applied AI**. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/mosquerast3) or by email at **mosquerast3.dev@gmail.com** — I'm always happy to talk about software, data and new challenges.
