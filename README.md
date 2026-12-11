@@ -35,13 +35,18 @@ I'm a **Data Engineer with 5+ years of experience**. I build and run data pipeli
 - **Enterprise SSO:** integrated Single Sign-On with Azure Active Directory.
 - 🏆 **Top performer** at Capgemini two years in a row.
 
+### Projects
+
+- **[Lumen](https://github.com/MosqueraSt3/lumen-beauty-intelligence)**: market intelligence for a beauty studio. Turns bookings, competitors and public data into campaign and retention decisions, with privacy by design. *Python · dbt · DuckDB · Airflow · Streamlit* · [Live demo](https://lumen-beauty-intelligence.streamlit.app)
+- **[Studio booking app](https://github.com/MosqueraSt3/studio-booking-app)**: the full-stack app a lash and brow studio uses every day (agenda, clients with retouch cycles, finances, satisfaction survey). It is the data source of Lumen. *TypeScript · NestJS · Next.js · Prisma · PostgreSQL*
+
 ### Stack
 
 | | |
 |---|---|
-| **Data** | Python · SQL · Snowflake · Databricks · Apache Airflow · Power BI · Tableau · SAP HANA |
+| **Data** | Python · SQL · Snowflake · Databricks · Apache Airflow · dbt · DuckDB · Power BI · Tableau · SAP HANA · Streamlit |
 | **Cloud** | AWS (S3, Glue, Lambda, EC2) · Azure Active Directory / SSO · Docker |
-| **Full-stack** | TypeScript · Node.js · Express · React · Vue · Angular · WebSockets |
+| **Full-stack** | TypeScript · Node.js · NestJS · Express · React · Next.js · Vue · Angular · Prisma · WebSockets |
 | **Databases** | PostgreSQL · MySQL · MongoDB |
 | **AI** | LLM agents · RAG · MCP servers · AI-assisted development |
 
